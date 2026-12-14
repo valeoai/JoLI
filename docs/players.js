@@ -73,7 +73,7 @@ function bindComparison(card) {
     const split = Math.max(0, Math.min(100, value));
     wipe.style.setProperty('--split', split + '%');
     handle.setAttribute('aria-valuenow', String(Math.round(split)));
-    handle.setAttribute('aria-valuetext', Math.round(split) + '% RGB-only baseline');
+    handle.setAttribute('aria-valuetext', Math.round(split) + '% Baseline');
   }
   function pointSplit(event) {
     const rect = wipe.getBoundingClientRect();

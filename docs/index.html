@@ -7,7 +7,7 @@
   <link rel="icon" href="favicon.svg?v=miroir-or4" type="image/svg+xml">
   <title>JoLI · Boosting Driving World Models with LiDAR Supervision</title>
   <link rel="stylesheet" href="edition.css?v=method3">
-<script defer src="players.js?v=lanecloud1"></script>
+<script defer src="players.js?v=baseline-label"></script>
   <script defer src="method.js"></script>
   <script defer src="cloud.js?v=drive3"></script>
 </head>
@@ -136,14 +136,14 @@
 </div></section>
 <section id="comparison"><h2>RGB-only baseline vs. JoLI</h2><p>The recorded drive is on the left. Drag the divider across the prediction to compare both models at the same instant.</p>
 <article class="scene-card" data-scene="scene-0018_clip008"><div class="scene-player"><div class="compare"><div class="panel"><div class="crop ground"><video muted loop playsinline aria-label="Recorded reference"></video></div><span class="tag">Ground truth</span></div>
- <div class="panel wipe"><div class="crop joint"><video muted loop playsinline aria-label="JoLI prediction"></video></div><div class="crop baseline"><video muted loop playsinline aria-label="RGB-only prediction"></video></div>
- <span class="tag left">RGB-only</span><span class="tag right">JoLI</span><button class="handle" role="slider" aria-label="RGB-only share" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span>‹ ›</span></button></div></div>
+ <div class="panel wipe"><div class="crop joint"><video muted loop playsinline aria-label="JoLI prediction"></video></div><div class="crop baseline"><video muted loop playsinline aria-label="Baseline prediction"></video></div>
+ <span class="tag left">Baseline</span><span class="tag right">JoLI</span><button class="handle" role="slider" aria-label="Baseline share" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span>‹ ›</span></button></div></div>
  <div class="transport"><button class="play">Play</button><input type="range" min="0" max="56" step="1" value="0" aria-label="Comparison frame"><output>0.00 s</output></div><span class="status" role="status"></span></div></article><article class="scene-card" data-scene="scene-0632_clip005"><div class="scene-player"><div class="compare"><div class="panel"><div class="crop ground"><video muted loop playsinline aria-label="Recorded reference"></video></div><span class="tag">Ground truth</span></div>
- <div class="panel wipe"><div class="crop joint"><video muted loop playsinline aria-label="JoLI prediction"></video></div><div class="crop baseline"><video muted loop playsinline aria-label="RGB-only prediction"></video></div>
- <span class="tag left">RGB-only</span><span class="tag right">JoLI</span><button class="handle" role="slider" aria-label="RGB-only share" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span>‹ ›</span></button></div></div>
+ <div class="panel wipe"><div class="crop joint"><video muted loop playsinline aria-label="JoLI prediction"></video></div><div class="crop baseline"><video muted loop playsinline aria-label="Baseline prediction"></video></div>
+ <span class="tag left">Baseline</span><span class="tag right">JoLI</span><button class="handle" role="slider" aria-label="Baseline share" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span>‹ ›</span></button></div></div>
  <div class="transport"><button class="play">Play</button><input type="range" min="0" max="56" step="1" value="0" aria-label="Comparison frame"><output>0.00 s</output></div><span class="status" role="status"></span></div></article><article class="scene-card" data-scene="scene-0523_clip002"><div class="scene-player"><div class="compare"><div class="panel"><div class="crop ground"><video muted loop playsinline aria-label="Recorded reference"></video></div><span class="tag">Ground truth</span></div>
- <div class="panel wipe"><div class="crop joint"><video muted loop playsinline aria-label="JoLI prediction"></video></div><div class="crop baseline"><video muted loop playsinline aria-label="RGB-only prediction"></video></div>
- <span class="tag left">RGB-only</span><span class="tag right">JoLI</span><button class="handle" role="slider" aria-label="RGB-only share" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span>‹ ›</span></button></div></div>
+ <div class="panel wipe"><div class="crop joint"><video muted loop playsinline aria-label="JoLI prediction"></video></div><div class="crop baseline"><video muted loop playsinline aria-label="Baseline prediction"></video></div>
+ <span class="tag left">Baseline</span><span class="tag right">JoLI</span><button class="handle" role="slider" aria-label="Baseline share" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span>‹ ›</span></button></div></div>
  <div class="transport"><button class="play">Play</button><input type="range" min="0" max="56" step="1" value="0" aria-label="Comparison frame"><output>0.00 s</output></div><span class="status" role="status"></span></div></article></section>
 <section id="results"><h2>Gains over the RGB-only baseline</h2>
 <p>On nuScenes, generating RGB and LiDAR together improves both video quality and trajectory adherence.</p>
